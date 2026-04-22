@@ -1,0 +1,4 @@
+{
+    "experiment_name": "Final_Churn_Analysis",
+    "cv_folds": 5
+}
